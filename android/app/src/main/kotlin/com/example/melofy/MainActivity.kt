@@ -1,4 +1,4 @@
-package com.example.melofy
+package com.melofy.music
 
 import io.flutter.embedding.android.FlutterActivity
 
