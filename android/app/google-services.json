@@ -12,7 +12,20 @@
           "package_name": "com.melofy.music"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "6802520529-8ni2ampq7oetticpi1a12ep8kiciu0l2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.melofy.music",
+            "certificate_hash": "a87bcd3ac77e2dc8d5525352e9bd435fec59b43a"
+          }
+        },
+        {
+          "client_id": "6802520529-v930snfnfupneb2q36nu0hrva20ruj30.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyBM23CebVZ7mAKxbeXZBdTZz6Ie7EKyqH0"
@@ -20,7 +33,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "6802520529-v930snfnfupneb2q36nu0hrva20ruj30.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "6802520529-sdo0rrb4cklp4ooe718386c6jdkln5kn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.melofy.music"
+              }
+            }
+          ]
         }
       }
     }

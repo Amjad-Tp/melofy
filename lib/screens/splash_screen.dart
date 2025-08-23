@@ -1,6 +1,8 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:melofy/functions/status_bar_color.dart';
+import 'package:melofy/screens/home_screen.dart';
 import 'package:melofy/screens/login_screen.dart';
 
 class SplashScreen extends StatelessWidget {
@@ -9,9 +11,21 @@ class SplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     statusBarColor();
-    Future.delayed(Duration(seconds: 1), () => Get.to(() => LoginScreen()));
+    Future.delayed(const Duration(seconds: 1), () {
+      final user = FirebaseAuth.instance.currentUser;
+
+      if (user != null) {
+        // User already logged in > Go to Home
+        Get.off(() => const HomeScreen());
+      } else {
+        // User not logged in > Go to Login
+        Get.off(() => const LoginScreen());
+      }
+    });
     return Scaffold(
-      body: Center(child: Image.asset('assets/images/logo.png', width: 100)),
+      body: Center(
+        child: Image.asset('assets/images/logo-radius.png', width: 100),
+      ),
     );
   }
 }

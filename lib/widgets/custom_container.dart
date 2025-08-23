@@ -27,7 +27,7 @@ class CustomContainer extends StatelessWidget {
       alignment: alignment,
       height: height,
       width: width,
-      padding: padding,
+      padding: padding ?? const EdgeInsets.all(10),
       margin: margin,
       decoration:
           decoration ??

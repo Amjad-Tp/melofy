@@ -38,7 +38,7 @@ class CustomTextfield extends StatelessWidget {
       maxLength: maxLength,
       textCapitalization: capitalization ?? TextCapitalization.words,
       decoration: InputDecoration(
-        contentPadding: const EdgeInsets.all(12),
+        contentPadding: const EdgeInsets.all(15),
         labelText: labelText,
         hintText: hintText,
         prefixIcon: prefixIcon != null
