@@ -16,6 +16,7 @@ class LoginScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
+              //--- image
               Center(
                 child: Image.asset(
                   'assets/images/logo-transparent.png',
@@ -23,6 +24,7 @@ class LoginScreen extends StatelessWidget {
                 ),
               ),
               cSizedBox50,
+              //--- welcome text
               const Text(
                 'Welcome to Melofy',
                 style: TextStyle(
@@ -31,6 +33,7 @@ class LoginScreen extends StatelessWidget {
                   color: whiteColor,
                 ),
               ),
+              //--- small text
               cSizedBox10,
               const Text(
                 'Here your favourite Songs and Playlists',

@@ -2,8 +2,8 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:melofy/functions/status_bar_color.dart';
-import 'package:melofy/screens/home_screen.dart';
 import 'package:melofy/screens/login_screen.dart';
+import 'package:melofy/widgets/bottom_nav_bar_widget.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
@@ -16,7 +16,7 @@ class SplashScreen extends StatelessWidget {
 
       if (user != null) {
         // User already logged in > Go to Home
-        Get.off(() => const HomeScreen());
+        Get.off(() => BottomNavBarWidget());
       } else {
         // User not logged in > Go to Login
         Get.off(() => const LoginScreen());

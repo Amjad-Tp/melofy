@@ -2,8 +2,9 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:get/get.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:melofy/functions/custom_snackbar.dart';
-import 'package:melofy/screens/home_screen.dart';
 import 'dart:developer';
+
+import 'package:melofy/widgets/bottom_nav_bar_widget.dart';
 
 class AuthController extends GetxController {
   final FirebaseAuth _auth = FirebaseAuth.instance;
@@ -31,7 +32,7 @@ class AuthController extends GetxController {
 
       await _auth.signInWithCredential(credential);
       customSnackBar("Signed in as ${_auth.currentUser?.displayName}");
-      Get.offAll(() => HomeScreen());
+      Get.offAll(() => BottomNavBarWidget());
     } catch (e) {
       customSnackBar(e.toString());
       log(e.toString());
