@@ -5,7 +5,7 @@ class BottomNavController extends GetxController {
   var currentIndex = 0.obs;
 
   // Change tab
-  void changeTab(int index) {
+  void changeIndex(int index) {
     currentIndex.value = index;
   }
 }

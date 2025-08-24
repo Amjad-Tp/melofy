@@ -11,7 +11,7 @@ class HomescreenWidgets {
           'Melofy',
           style: TextStyle(color: whiteColor, fontWeight: fw600, fontSize: 18),
         ),
-        appbarbutton('assets/images/search-icon.png', () {}),
+        // appbarbutton('assets/images/search-icon.png', () {}),
       ],
     );
   }
